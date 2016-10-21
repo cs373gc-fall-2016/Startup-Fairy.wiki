@@ -1,5 +1,5 @@
 ## Why Startups?
-A startup is defined by Merriam-Webster as a newly established business. While according to Neil Blumenthal, CEO of Warby Parker, "A startup is a company working to solve a problem where the solution is not obvious and success is not guaranteed." The latter definition is the one used by entrepreneurs around the world to describe the ideal they are seeking when they begin new business ventures. The appeal of the created a startup lies in the opportunity. Here are some quick stats about start ups for you:
+A startup is defined by Merriam-Webster as a newly established business. While according to Neil Blumenthal, CEO of Warby Parker, "A startup is a company working to solve a problem where the solution is not obvious and success is not guaranteed." The latter definition is the one used by entrepreneurs around the world to describe the ideal they are seeking when they begin new business ventures. The appeal of the creating a startup lies in the opportunity. Here are some quick stats about start ups for you:
 
 * 500,000 people start businesses each month
 * 50,000,000 startups are created worldwide each year
@@ -17,8 +17,6 @@ With 50 million businesses being created each year, it can be difficult to creat
 Despite the amount of money invested in startups each year, it can still be difficult for new companies to find funding sources. 
 
 ### There are a lot of different career paths
-
-
 All told, it can be very overwhelming to someone who is not familiar with startup culture. That's where our website, Startup Fairy, comes in.
 
 ## Our Solution

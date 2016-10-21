@@ -26,4 +26,4 @@ Startup Fairy allows the user to search for statistics for a plethora of startup
 ## Our Solution
 Startup Fairy is a guide for people who want to learn more about startup culture and get acquainted with the major players in the industry.
 
-The use of this site will provide for an easier transition into startup culture as well as understanding what each respective truly does as well as exhibit their company culture. 
+The use of this site will provide for an easier transition into startup culture as well as understanding what each respective truly does as well as exhibit their company culture. There are various models implemented in the site to allow for users to search through different mediums to filter for what they are looking for in a company.

@@ -16,9 +16,8 @@ With 50 million businesses being created each year, it can be difficult to creat
 ### Financial organizations can seem out of reach
 Despite the amount of money invested in startups each year, it can still be difficult for new companies to find funding sources. 
 
-### It can difficult to decide where is the best place to pursue a certain vocation.
+### There are a lot of different career paths
 
-### There are a lot of different career paths.
 
 All told, it can be very overwhelming to someone who is not familiar with startup culture. That's where our website, Startup Fairy, comes in.
 

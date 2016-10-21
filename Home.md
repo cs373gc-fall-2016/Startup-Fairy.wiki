@@ -1,12 +1,10 @@
-### Introduction
-This will be the title and introduction section
-The group name.
-The group members.
+## Introduction
+Our group name is Startup Fairy. Our team consists of Marcus Cruz, Svyatoslav Ilinskiy, Addy Kim, Ajmal Khan, Eugene Ng, Cameron Reynoldson, and Madeline Stager.
 
 
-### The Problem
+## The Problem
 What is the problem?
 
 
-### Our Solution
+## Our Solution
 What are the use cases?

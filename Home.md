@@ -14,11 +14,3 @@ Our group name is Startup Fairy. Our team consists of Marcus Cruz, Svyatoslav Il
 * **Cameron Reynoldson:** I love all things fat cats, competitive programming and infrastructure. I'm currently a CS major at UT Austin and worked at Dropbox this past summer on rebuilding their feature gating system in Go.
 
 * **Madeline Stager:** Hi, I'm a Computer Science student at UT Austin. In my free time I like hiking, camping and playing frisbee.
-
-
-## The Problem
-What is the problem?
-
-
-## Our Solution
-Startup Fairy is a tool for people who want to learn more about startup culture and get acquainted with the major players in the industry.

@@ -13,6 +13,8 @@ While the benefits of immersing yourself in startup culture are obvious, there a
 
 All told, it can be very overwhelming to someone who is not familiar with startup culture. That's where our website, Startup Fairy, comes in.
 
+[redo this to use more words]
+
 ## Our Solution
 Startup Fairy is a guide for people who want to learn more about startup culture and get acquainted with the major players in the industry.
 

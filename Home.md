@@ -1,5 +1,10 @@
+## Group Information
+Name: Startup Fairy
+Members: Marcus Cruz, Svyatoslav Ilinskiy, Ajmal Khan, Addy Kim, Eugene Ng, Cameron Reynoldson, and Madeline Stager
+Site: [Startup Fairy](http://www.startupfairy.com)
+
+
 ## About Us
-Our group name is Startup Fairy. Our team consists of Marcus Cruz, Svyatoslav Ilinskiy, Ajmal Khan, Addy Kim, Eugene Ng, Cameron Reynoldson, and Madeline Stager.
 
 * **Marcus Cruz:** Hey y’all, my name is Marcus Cruz, but I also go by Mark. I’m a student at the University of Texas at Austin studying computer science. My hobbies are photography, video games, hiking, and listening to music.
 

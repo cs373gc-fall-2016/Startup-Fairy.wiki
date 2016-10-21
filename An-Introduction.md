@@ -1,8 +1,19 @@
 ## Why Startups?
-A startup is defined by Merriam-Webster as a newly established business. While according to Neil Blumenthal, CEO of Warby Parker, "A startup is a company working to solve a problem where the solution is not obvious and success is not guaranteed." Despite the varying definitions, one thing is for certain: startups are growing, and they are growing fast.
+A startup is defined by Merriam-Webster as a newly established business. While according to Neil Blumenthal, CEO of Warby Parker, "A startup is a company working to solve a problem where the solution is not obvious and success is not guaranteed." The latter definition is the one used by entrepreneurs around the world to describe the ideal they are seeking when they begin new business ventures. 
+
+[insert blah blah blah and stats about funding/startups]
 
 ## The Problem
-There are a lot of start ups. There are a lot of financial organizations. It can be overwhelming to a person who is trying to break in to the industry.
+While the benefits of immersing yourself in startup culture are obvious, there are a few problems that people may encounter when they attempt to break in to the industry.
+
+* There are a lot of start ups. 
+* There are a lot of financial organizations. 
+* It can difficult to decide where is the best place to pursue a certain vocation.
+* There are a lot of different career paths.
+
+All told, it can be very overwhelming to someone who is not familiar with startup culture. That's where our website, Startup Fairy, comes in.
 
 ## Our Solution
 Startup Fairy is a guide for people who want to learn more about startup culture and get acquainted with the major players in the industry.
+
+[insert blah blah blah about why our site is cool]

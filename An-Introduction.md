@@ -10,14 +10,15 @@ A startup is defined by Merriam-Webster as a newly established business. While a
 These factors mean that now is the best period to start or join a new business. While the benefits of  a startup should be obvious, there are a few problems that people may encounter when they attempt to break in to the industry.
 
 ## The Problem
-* Finding a novel idea can be hard
+### Finding a novel idea can be hard
 With 50 million businesses being created each year, it can be difficult to create a product and business that hasn't already been made.
 
-* Financial organizations can seem out of reach
+### Financial organizations can seem out of reach
 Despite the amount of money invested in startups each year, it can still be difficult for new companies to find funding sources. 
 
-* It can difficult to decide where is the best place to pursue a certain vocation.
-* There are a lot of different career paths.
+### It can difficult to decide where is the best place to pursue a certain vocation.
+
+### There are a lot of different career paths.
 
 All told, it can be very overwhelming to someone who is not familiar with startup culture. That's where our website, Startup Fairy, comes in.
 

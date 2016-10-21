@@ -1,6 +1,8 @@
 ## Group Information
 Name: Startup Fairy
+
 Members: Marcus Cruz, Svyatoslav Ilinskiy, Ajmal Khan, Addy Kim, Eugene Ng, Cameron Reynoldson, and Madeline Stager
+
 Site: [Startup Fairy](http://www.startupfairy.com)
 
 

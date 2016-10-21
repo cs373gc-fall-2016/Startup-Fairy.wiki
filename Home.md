@@ -1,3 +1,5 @@
+![Startup Fairy logo](https://s22.postimg.org/hd2dsock1/Untitled_1.png)
+
 ## Group Information
 Name: Startup Fairy
 

@@ -1,25 +1,27 @@
 ## Why Startups?
 A startup is defined by Merriam-Webster as a newly established business. While according to Neil Blumenthal, CEO of Warby Parker, "A startup is a company working to solve a problem where the solution is not obvious and success is not guaranteed." The latter definition is the one used by entrepreneurs around the world to describe the ideal they are seeking when they begin new business ventures. The appeal of the created a startup lies in the opportunity. Here are some quick stats about start ups for you:
 
-* 514,000 new business owners each year
+* 500,000 people start businesses each month
 * 50,000,000 startups are created worldwide each year
 * $48,300,000,000 dollars are invested in startups each year
-* 
+* Software companies alone received $13 billion in funding last year
+* Crowdfunding raises $2 million per day
+
+These factors mean that now is the best period to start or join a new business. While the benefits of  a startup should be obvious, there are a few problems that people may encounter when they attempt to break in to the industry.
 
 ## The Problem
-While the benefits of immersing yourself in startup culture are obvious, there are a few problems that people may encounter when they attempt to break in to the industry.
+### Finding a novel idea can be hard
+With 50 million businesses being created each year, it can be difficult to create a product and business that hasn't already been made.
 
-* Nine out of ten startups will fail. 
-* It can be difficult to distinguish your product in a sea full of companies.
-* There are a lot of financial organizations. 
-* It can difficult to decide where is the best place to pursue a certain vocation.
-* There are a lot of different career paths.
+### Financial organizations can seem out of reach
+Despite the amount of money invested in startups each year, it can still be difficult for new companies to find funding sources. 
+
+### There are a lot of different career paths
+
 
 All told, it can be very overwhelming to someone who is not familiar with startup culture. That's where our website, Startup Fairy, comes in.
 
-[redo this to use more words]
-
 ## Our Solution
-Startup Fairy is a guide for people who want to learn more about startup culture and get acquainted with the major players in the industry.
+Startup Fairy is a guide for people who want to learn more about startup culture and get acquainted with the major players in the industry. Startup Fairy allows the user to search for statistics for a plethora of startups as well as company demographics that will help in their search for place of employment. The use of this service will allow for an aggregate foundation for data provided for a respective startup all in one coherent location.
 
-[insert blah blah blah about why our site is cool]
+The use of this site will provide for an easier transition into startup culture as well as understanding what each respective truly does as well as exhibit their company culture. There are various models implemented in the site to allow for users to search through different mediums to filter for what they are looking for in a company.

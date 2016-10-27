@@ -25,6 +25,17 @@ We used pip in order to install flask. In the future we would like to take advan
 #####Griddle
 Griddle provides sortable tables, pagination, and is built using the React library. Much of the requirements for this assignment are satisfiable using Griddle. We did not want to hardcode a table in this phase since we would have to switch to a dynamic table in Phase 2 anyways.
 
+
+####Migrating from Phase1 to Phase 2
+In Phase 1 we merely used .json files that were grabbed from the file structure. The filenames contained no space in the names, and . In order to grab the file names, we removed all the spaces. For example, `ElonMusk.json` could be found at `startupfairy.com/people/ElonMusk`. This works for a static site, but not so well for a dynamic website. It is also not as user friendly to not be able to find Elon Musk's details at `startupfairy.com/people/elonmusk`. We want the url to not be case sensitive.
+
+For Phase 2, we changed `views.py`. In `views.py` we were telling Flask to take a json file we passed based on the name of whatever model we were handling. We'd pass that json file to React and allow Griddle-React to handle displaying the information. 
+
+We gave Griddle some configurations and rules to follow in order to display rows and columns that made sense. It does not make sense to display a summary of a person in a table. It also does not make sense to display a list that is hundreds of people long for a city object. Instead, we customize with React in order to display only a few people. That information should instead be displayed in the page dedicated to that object.
+
+Another change we made from going phase1 to phase 2, was how we choose which information to display. Now that we had a database, we were able to make SQL queries in order to grab information and have React and Flask populate the templates with information. At first we were worried that there would be a potential for SQL injection if we're using the database ID to grab the content, but because we will never be making a POST request with our given API, we decided this was a non issue.
+
+
 ## Back-end
 
 The backend involves the use of the Python microframework, entitled, "Flask". This lightweight framework allows us to use RESTful request dispatching as necessary via the project requirements in further phases. The framework also allows for a lot of flexibility as well as a dev server.

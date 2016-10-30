@@ -44,6 +44,9 @@ A tutorial on how to use flask as well as install it can be found [here](http://
 
 We used tools such as Pylint, PyDoc, and autopep8 to make it easier to maintain a consistent style among the Python files.
 
+#### Installing Docker
+In order to avoid having to install Postgres on our personal machines, we installed made use of Downing's Python Docker image and added the rest of our front-end back end stack. Then we pushed the Docker image to Addy's docker hub twice so that we did not have to rebuild the image every time. We pushed the images twice, one tagged as base and the other tagged as latest. Latest will be updated in the future once we define our schema.
+
 ## Embedded Media Services
 For this phrase we only used Twitter for our details page. Twitter provides an easy to use embedded timeline feed when we provide it the twitter username. If we have on hand the entitie's twitter handle, then we are able to use that to display their Twitter feed.
 

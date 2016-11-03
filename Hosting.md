@@ -1,5 +1,5 @@
 How do you set up the Digital Ocean or AWS server?
-For this project, we chose to go with Digital Ocean because of its simplicity and power. To set up the server, we followed these steps:
+For this project, we chose to go with Digital Ocean because of its simplicity and power. Digital Ocean is deemed to be a robust computing platform for the cloud, which is used by many popular tech giants and if we wanted to get used to industry-wide standards, then one of the best ways to learn is to use the technologies that they use themselves. To set up the server, we followed these steps:
 
 ## Account Creation
 1. Navigate to digitalocean.com

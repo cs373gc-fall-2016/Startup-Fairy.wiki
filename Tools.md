@@ -53,6 +53,6 @@ In order to make development simpler, we built the base container and hosted it 
 We used the official POSTGRES docker image to set up our database with. Then we connect to our POSTGRES database using SQLAlchemy
 
 ## Embedded Media Services
-For this phrase we only used Twitter for our details page. Twitter provides an easy to use embedded timeline feed when we provide it the twitter username. If we have on hand the entitie's twitter handle, then we are able to use that to display their Twitter feed.
+For this phase we only used Twitter for our details page. Twitter provides an easy to use embedded timeline feed when we provide it the twitter username. If we have on hand the entities' twitter handle, then we are able to use that to display their Twitter feed.
 
 Other useful we may be able to embed in the future may be a stock ticker for companies or any other metric to evaluate companies with.

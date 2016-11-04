@@ -11,7 +11,7 @@ These factors mean that now is the best period to start or join a new business. 
 
 ## The Problem
 ### Finding a novel idea can be hard
-With 50 million businesses being created each year, it can be difficult to create a product and business that hasn't already been made.
+With 50 million businesses being created each year, it can be difficult to create a product and business that hasn't already been made. There are multiple startups out there nowadays that are all doing the same thing, which leads to a decrease in the need to fund multiple startups that are imitating each other. An incubator is less likely to fund a replica of an idea over the original idea. Startup fairy can also ensure that startups aren't copying each other and allow themselves to render their ideas if need be to not duplicate similar solutions to the same problems or even to the same demographic.
 
 ### Financial organizations can seem out of reach
 Despite the amount of money invested in startups each year, it can still be difficult for new companies to find funding sources. Incubators and other different sources of income may not provide sufficient funds for an extended period of time and this leads to a bottleneck as to how the startup can continue thriving and eventually become self-sufficient after continuous, healthy rounds of seed funding that will allow the organization to develop and properly mature.

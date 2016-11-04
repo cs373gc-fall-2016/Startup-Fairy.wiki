@@ -14,7 +14,7 @@ These factors mean that now is the best period to start or join a new business. 
 With 50 million businesses being created each year, it can be difficult to create a product and business that hasn't already been made.
 
 ### Financial organizations can seem out of reach
-Despite the amount of money invested in startups each year, it can still be difficult for new companies to find funding sources. 
+Despite the amount of money invested in startups each year, it can still be difficult for new companies to find funding sources. Incubators and other different sources of income may not provide sufficient funds for an extended period of time and this leads to a bottleneck as to how the startup can continue thriving and eventually become self-sufficient after continuous, healthy rounds of seed funding that will allow the organization to develop and properly mature.
 
 ### There are a lot of different career paths
 All told, it can be very overwhelming to someone who is not familiar with startup culture. That's where our website, Startup Fairy, comes in.

@@ -1,4 +1,4 @@
-[API](#API)
+[API](#API)  
 [Scraping](#Scraping)
 
 ## API
@@ -51,7 +51,7 @@ We used the data from [Crunchbase](http://crunchbase.com/) in our project.
 Why Crunchbase? We managed to get data from them unlike certain other website
 like [Angellist](https://angel.co/). 
 First we got the data as input ([more info](#Input)), then transformed it ([more info](#Processing))
-into json files((read more[#Output])).
+into json files ([read more](#Output)).
 
 After that, we wrote a [script](../blob/dev/startupfairy/populate_db.py) that parsed our json files and inputted them into our database. 
 

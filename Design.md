@@ -38,7 +38,7 @@ For any of those models the way you request information is identical.
 ### Simplicity of Implementation
 For us it is easy to implement because it's a simple request to our database. 
 Our Database contains 4 tables, so we query the appropriate one. 
-* If there is no parameters, we get all rows and convert them to json. 
+* If there is no parameters, we get all rows and convert them to JSON. 
 * If there is a parameter we only select the ones whose id matches the id field of the table
 
 ### Reuse of information
@@ -65,7 +65,7 @@ As input we had 4 different kinds of data:
 
 ### Output
 
-Our output consisted of 4 json files, which matches our api pretty nicely. 
+Our output consisted of 4 JSON files, which matches our api pretty nicely. 
 Each file also had a companion file, with just one data of the model (for reference and testing)
 
 | File          | Companion     | Instances  |
@@ -80,7 +80,7 @@ You can look at the contents of the files on Github or on [Apiary](http://docs.s
 ### Processing
 
 Processing of files required quite a bit of work. 
-We would combine the data into a python dictionary as follows and then use json.dumps to output them as JSON. 
+We would combine the data into a python dictionary as follows and then use `json.dumps` to output them as JSON. 
  
 #### Cities
 
@@ -111,7 +111,7 @@ We would also try to find their employers and roles in Relationships.
 
 ## DB Models (inserting data into DB after scraping)
 
-After we scraped the appropriate information from the Crunchbase API, we were left with a series of JSON files that contained all of the necessary data we needed to store the information in the database. Once we had these files ready, we wrote a [script](../blob/dev/startupfairy/populate_db.py) to take these JSON files, deserialize them into objects represented in [script](../blob/dev/startupfairy/models.py) and go through each object one-by-one and perform the following functionality:
+After we scraped the appropriate information from the Crunchbase API, we were left with a series of JSON files that contained all of the necessary data we needed to store the information in the database. Once we had these files ready, we wrote a [script](../blob/dev/startupfairy/populate_db.py) to take these JSON files, deserialize them into objects represented in [script](../blob/dev/startupfairy/models.py) using `json.loads` and go through each object one-by-one and perform the following functionality:
 * `db.session.add(db_object) # do this for all database records that we want to store`
 * `db.session.commit() # this commits our additions to the postgres database`
 

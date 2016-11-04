@@ -50,7 +50,7 @@ In order to avoid having to install Postgres on our personal machines, we instal
 In order to make development simpler, we built the base container and hosted it on Docker hub so that every person could easily set up their environment.
 
 #### POSTGRES
-We used the official POSTGRES docker image to set up our database with. Then we connect to our POSTGRES database using SQLAlchemy
+We used the official POSTGRES docker image to set up our database with. Then we connect to our POSTGRES database using SQLAlchemy. PostGres being an open-source database allows for tremendous growth and will allow for better tools and features to be provided over the course of the years. With over fifteen years of open-source contributions provided to the postgres community, this database appears to be a good fit with a site that's meant to display a vast amount of information on startups.
 
 ## Embedded Media Services
 For this phase we only used Twitter for our details page. Twitter provides an easy to use embedded timeline feed when we provide it the twitter username. If we have on hand the entities' twitter handle, then we are able to use that to display their Twitter feed.

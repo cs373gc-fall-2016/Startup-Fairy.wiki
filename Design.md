@@ -1,5 +1,5 @@
-[API](#API)  
-[Scraping](#Scraping)
+[API](#api)  
+[Scraping](#scraping)
 
 ## API
 Full API description is provided on [Apiary](http://docs.startupfairy.apiary.io/)
@@ -50,8 +50,8 @@ For instance, if you have a json response for a financial org "Youniversity Vent
 We used the data from [Crunchbase](http://crunchbase.com/) in our project. 
 Why Crunchbase? We managed to get data from them unlike certain other website
 like [Angellist](https://angel.co/). 
-First we got the data as input ([more info](#Input)), then transformed it ([more info](#Processing))
-into json files ([read more](#Output)).
+First we got the data as input ([more info](#input)), then transformed it ([more info](#processing))
+into json files ([read more](#output)).
 
 After that, we wrote a [script](../blob/dev/startupfairy/populate_db.py) that parsed our json files and inputted them into our database. 
 

@@ -1,7 +1,10 @@
-# API
+[API](#API)
+[Scraping](#Scraping)
+
+## API
 Full API description is provided on [Apiary](http://docs.startupfairy.apiary.io/)
 
-# Model overview
+## Model overview
 The website contains 4 models: Company, Financial Organization, Person, and City. 
 All of them link to each other:
 * Company contains links to Financial Orgs that funded them, People who worked there and city where they are located 
@@ -10,17 +13,17 @@ All of them link to each other:
 * City links to Companies, Financial Orgs, and People who are located in the city
 
 
-# Challenge of API design
+## Challenge of API design
 We were faced with a challenge to design the API that met the following constrains.
-## Simplicity of use
+### Simplicity of use
 The API has to be simple to use. Anyone has to be able to figure out how to get the information from it. The less user has to look at the documentation, the more time they can spend on actually building stuff. 
-## Simplicity of implementation
+### Simplicity of implementation
 The API has to be simple to implement. It should not require us to go out of the way to do it
-## Reuse of information
+### Reuse of information
 User should be able to use result of one API request as a parameter to another to get more information
 
-# How we met those constraints
-## Simplicity of use
+## How we met those constraints
+### Simplicity of use
 Our API is simple to use.
 We have 4 models:
 * cities
@@ -32,12 +35,88 @@ For any of those models the way you request information is identical.
 * If you call GET /{modelname}, you will get a list of all instances of the model in the fiorm of a json array.
 * If you call GET /{modelname} with a string parameter, you will get an instance of a model whose name is equal to the name of the string
 
-## Simplicity of Implementation
+### Simplicity of Implementation
 For us it is easy to implement because it's a simple request to our database. 
 Our Database contains 4 tables, so we query the appropriate one. 
 * If there is no parameters, we get all rows and convert them to json. 
 * If there is a parameter we only select the ones whose name matches the name field of the table
 
-## Reuse of information
+### Reuse of information
 The returned fields link to each other using their names. 
 For instance, if you have a json response for a financial org "Youniversity Ventures", you can look through the list of companies it invested in, and query each single one with their name.
+
+## Scraping
+
+We used the data from [Crunchbase](http://crunchbase.com/) in our project. 
+Why Crunchbase? We managed to get data from them unlike certain other website
+like [Angellist](https://angel.co/). 
+First we got the data as input ([more info](#Input)), then transformed it ([more info](#Processing))
+into json files((read more[#Output])).
+
+After that, we wrote a [script](../blob/dev/startupfairy/populate_db.py) that parsed our json files and inputted them into our database. 
+
+### Input
+
+As input we had 4 different kinds of data:
+* Objects. Data included here was companies, people, and financial orgs. 
+* Relationships. From here we were only interested in employee-employer relationships. 
+* Investments. Data that contains information about financial orgs and people investing in companies
+* People. Contains people's ids, names, and birthplaces. 
+
+### Output
+
+Our output consited of 4 .json files, which matched our api pretty nicely. 
+Each file also had a companion file, with just one data of the model (for reference and testing)
+| File          | Instances     | Companion  |
+| ------------- |:-------------:| ---------: |
+| [cities.json](../blob)   | right-aligned | $1600      |
+| col 2 is      | centered      |   $12      |
+| zebra stripes | are neat      |    $1      |
+| zebra stripes | are neat      |    $1      |
+(TODO: link)
+TODO: table???
+* cities.json (list of 32 objects)
+* companies.json (list of 1000 objects)
+* financial_orgs.json (list of 1000 objects)
+* people.json (list of 1000 objects)
+
+There are also 4 companion files to each of them:
+(TODO: link)
+* companies_sample.json (list of 1 objects)
+* cities_sample.json
+* financial_org_sample.json
+* people_sample.json
+
+You can look at the contents of the files on Github or on [Apiary](http://docs.startupfairy.apiary.io/).
+
+### Processing
+
+Processing of files required quite a bit of work. 
+We would combine the data into a python dictionary as follows and then use json.dumps to output them as json. 
+ 
+#### Cities
+
+To get the cities, we would look through Objects and collect some cities, then we would try to find objects
+with that city. We had to put some a limitation on cities:
+they had to have a state code (meaning they had to be in the US).
+Then we would look in Objects for the following:
+* Companies in the city
+* Financial Orgs in the city
+* People in the city
+
+#### Companies
+
+We got the companies from the Objects but it did not have all the information we need.
+We made two more requests:
+* Fetch funders from Investments
+* Fetch employees from Relationships
+
+#### Financial Organizations
+
+We would get financial organization from Objects, and then we would look for investments they made in investments. 
+
+#### People
+
+We would get people from Objects. However, often city property would be empty, so we would go thorugh People
+and look at their birthplace. 
+We would also try to find their employers and roles in Relationships. 

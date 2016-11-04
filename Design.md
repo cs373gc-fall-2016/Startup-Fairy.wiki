@@ -43,7 +43,7 @@ Our Database contains 4 tables, so we query the appropriate one.
 
 ### Reuse of information
 The returned fields link to each other using their names. 
-For instance, if you have a json response for a financial org "Youniversity Ventures", you always have access to their id. That way you can look through the list of companies it invested in, and query each single one with their id.
+For instance, if you have a JSON response for a financial org "Youniversity Ventures", you always have access to their id. That way you can look through the list of companies it invested in, and query each single one with their id.
 
 ## Scraping
 
@@ -51,9 +51,9 @@ We used the data from [Crunchbase](http://crunchbase.com/) in our project.
 Why Crunchbase? We managed to get data from them unlike certain other website
 like [Angellist](https://angel.co/). 
 First we got the data as input ([more info](#input)), then transformed it ([more info](#processing))
-into json files ([read more](#output)).
+into JSON files ([read more](#output)).
 
-After that, we wrote a [script](../blob/dev/startupfairy/populate_db.py) that parsed our json files and inputted them into our database. 
+After that, we wrote a [script](../blob/dev/startupfairy/populate_db.py) that parsed our JSON files and inputted them into our database. 
 
 ### Input
 
@@ -65,7 +65,7 @@ As input we had 4 different kinds of data:
 
 ### Output
 
-Our output consited of 4 json files, which matches our api pretty nicely. 
+Our output consisted of 4 json files, which matches our api pretty nicely. 
 Each file also had a companion file, with just one data of the model (for reference and testing)
 
 | File          | Companion     | Instances  |
@@ -80,7 +80,7 @@ You can look at the contents of the files on Github or on [Apiary](http://docs.s
 ### Processing
 
 Processing of files required quite a bit of work. 
-We would combine the data into a python dictionary as follows and then use json.dumps to output them as json. 
+We would combine the data into a python dictionary as follows and then use json.dumps to output them as JSON. 
  
 #### Cities
 
@@ -105,6 +105,14 @@ We would get financial organization from Objects, and then we would look for inv
 
 #### People
 
-We would get people from Objects. However, often city property would be empty, so we would go thorugh People
+We would get people from Objects. However, often city property would be empty, so we would go through People
 and look at their birthplace. 
 We would also try to find their employers and roles in Relationships. 
+
+## DB Models (inserting data into DB after scraping)
+
+After we scraped the appropriate information from the Crunchbase API, we were left with a series of JSON files that contained all of the necessary data we needed to store the information in the database. Once we had these files ready, we wrote a [script](../blob/dev/startupfairy/populate_db.py) to take these JSON files, deserialize them into objects represented in [script](../blob/dev/startupfairy/models.py) and go through each object one-by-one and perform the following functionality:
+* `db.session.add(db_object) # do this for all database records that we want to store`
+* `db.session.commit() # this commits our additions to the postgres database`
+
+After this script was run, the data was in the database and ready to go.

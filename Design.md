@@ -116,3 +116,16 @@ After we scraped the appropriate information from the Crunchbase API, we were le
 * `db.session.commit() # this commits our additions to the postgres database`
 
 After this script was run, the data was in the database and ready to go.
+
+## DB Models (querying the DB for information)
+
+Once the data was populated into the database, all that was left was to figure out how to query the data so that we can serve it through our API. We had two special cases for querying data that we needed to cover:
+* Query ALL instances of a particular model
+* Query ONE instance of a particular model
+
+To do this, we used the following functions respectively:
+* `db.session.query(ModelName).all()`
+* `db.session.query(ModelName).filter_by(id = <id of model>).one()`
+
+Once these were done, our routes were ready to go and our data was ready to be served.
+

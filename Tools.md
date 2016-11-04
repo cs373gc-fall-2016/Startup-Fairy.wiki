@@ -55,4 +55,6 @@ We used the official POSTGRES docker image to set up our database with. Then we 
 ## Embedded Media Services
 For this phase we only used Twitter for our details page. Twitter provides an easy to use embedded timeline feed when we provide it the twitter username. If we have on hand the entities' twitter handle, then we are able to use that to display their Twitter feed.
 
-Other useful we may be able to embed in the future may be a stock ticker for companies or any other metric to evaluate companies with.
+Other useful embedded media services we may be able to embed in the future may be a stock ticker for companies or any other metric to evaluate companies with. Also, the use of other media services such as Facebook and startup pages that are on other mediums of social media may provide very useful information of that respective startup.
+
+Social media has been a great tool in getting data out and quickly as to what companies are up to and what social impact they are exhibiting. Instagram may also be of use as images may provide a plethora of information of what the company is trying to show the media.

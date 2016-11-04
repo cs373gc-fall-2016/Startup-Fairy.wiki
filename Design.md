@@ -65,27 +65,15 @@ As input we had 4 different kinds of data:
 
 ### Output
 
-Our output consited of 4 .json files, which matched our api pretty nicely. 
+Our output consited of 4 json files, which matches our api pretty nicely. 
 Each file also had a companion file, with just one data of the model (for reference and testing)
-| File          | Instances     | Companion  |
-| ------------- |:-------------:| ---------: |
-| [cities.json](../blob)   | right-aligned | $1600      |
-| col 2 is      | centered      |   $12      |
-| zebra stripes | are neat      |    $1      |
-| zebra stripes | are neat      |    $1      |
-(TODO: link)
-TODO: table???
-* cities.json (list of 32 objects)
-* companies.json (list of 1000 objects)
-* financial_orgs.json (list of 1000 objects)
-* people.json (list of 1000 objects)
 
-There are also 4 companion files to each of them:
-(TODO: link)
-* companies_sample.json (list of 1 objects)
-* cities_sample.json
-* financial_org_sample.json
-* people_sample.json
+| File          | Companion     | Instances  |
+| ------------- | ------------- | ---------- |
+| [cities.json](../blob/dev/startupfairy/static/data/db_dump/cities.json) | [cities_sample.json](../blob/dev/startupfairy/static/data/db_dump/cities_sample.json) | 32 |
+| [companies.json](../blob/dev/startupfairy/static/data/db_dump/companies.json) | [companies_sample.json](../blob/dev/startupfairy/static/data/db_dump/companies_sample.json) | 1000 |
+| [finorgs.json](../blob/dev/startupfairy/static/data/db_dump/finorgs.json) | [finorg_sample.json](../blob/dev/startupfairy/static/data/db_dump/finorg_sample.json) | 1000 |
+| [people.json](../blob/dev/startupfairy/static/data/db_dump/people.json) | [people_sample.json](../blob/dev/startupfairy/static/data/db_dump/people_sample.json) | 1000 |
 
 You can look at the contents of the files on Github or on [Apiary](http://docs.startupfairy.apiary.io/).
 

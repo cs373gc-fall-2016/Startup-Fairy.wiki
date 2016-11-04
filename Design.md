@@ -32,18 +32,18 @@ We have 4 models:
 * financialorgs
 
 For any of those models the way you request information is identical.
-* If you call GET /{modelname}, you will get a list of all instances of the model in the fiorm of a json array.
-* If you call GET /{modelname} with a string parameter, you will get an instance of a model whose name is equal to the name of the string
+* If you call GET /api/{modelname}, you will get a list of all instances of the model in the form of a json array.
+* If you call GET /api/{modelname} with a string id, you will get an instance of a model whose id is that id.
 
 ### Simplicity of Implementation
 For us it is easy to implement because it's a simple request to our database. 
 Our Database contains 4 tables, so we query the appropriate one. 
 * If there is no parameters, we get all rows and convert them to json. 
-* If there is a parameter we only select the ones whose name matches the name field of the table
+* If there is a parameter we only select the ones whose id matches the id field of the table
 
 ### Reuse of information
 The returned fields link to each other using their names. 
-For instance, if you have a json response for a financial org "Youniversity Ventures", you can look through the list of companies it invested in, and query each single one with their name.
+For instance, if you have a json response for a financial org "Youniversity Ventures", you always have access to their id. That way you can look through the list of companies it invested in, and query each single one with their id.
 
 ## Scraping
 

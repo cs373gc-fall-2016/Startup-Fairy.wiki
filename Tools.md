@@ -19,22 +19,25 @@ Bower is a front-end dependency manager which makes it easy to download all of t
 #####React
 React is actually an open source library by Facebook. We decided to use React because some of our members had already begun learning it on the side. The documentation and quick start guide is somewhat confusing to follow as someone who is a beginner to React. Setting up React is difficult without a package manager. The CDN's that Facebook provides are of the minified scripts, and do not provide any debugging functionality. In fact, the minified React scripts will pop an error to download the non-minified scripts in order to see the full error messages. We also found the distinction between React, ReactDOM, JSXTransformer (now Deprecated) to be confusing.
 
-######Pip
+#####Pip
 We used pip in order to install flask. In the future we would like to take advantage of `pip install -r requirements.txt` in order to avoid having to paste a long command from the README.
 
 #####Griddle
 Griddle provides sortable tables, pagination, and is built using the React library. Much of the requirements for this assignment are satisfiable using Griddle. We did not want to hardcode a table in this phase since we would have to switch to a dynamic table in Phase 2 anyways.
 
 
-####Migrating from Phase1 to Phase 2
+####Migrating from Phase 1 to Phase 2
 In Phase 1 we merely used .json files that were grabbed from the file structure. The filenames contained no space in the names, and . In order to grab the file names, we removed all the spaces. For example, `ElonMusk.json` could be found at `startupfairy.com/people/ElonMusk`. This works for a static site, but not so well for a dynamic website. It is also not as user friendly to not be able to find Elon Musk's details at `startupfairy.com/people/elonmusk`. We want the url to not be case sensitive.
 
 For Phase 2, we changed `views.py`. In `views.py` we were telling Flask to take a json file we passed based on the name of whatever model we were handling. We'd pass that json file to React and allow Griddle-React to handle displaying the information. 
 
 We gave Griddle some configurations and rules to follow in order to display rows and columns that made sense. It does not make sense to display a summary of a person in a table. It also does not make sense to display a list that is hundreds of people long for a city object. Instead, we customize with React in order to display only a few people. That information should instead be displayed in the page dedicated to that object.
 
-Another change we made from going phase1 to phase 2, was how we choose which information to display. Now that we had a database, we were able to make SQL queries in order to grab information and have React and Flask populate the templates with information. At first we were worried that there would be a potential for SQL injection if we're using the database ID to grab the content, but because we will never be making a POST request with our given API, we decided this was a non issue.
+Another change we made from going phase 1 to phase 2, was how we choose which information to display. Now that we had a database, we were able to make SQL queries in order to grab information and have React and Flask populate the templates with information. At first we were worried that there would be a potential for SQL injection if we're using the database ID to grab the content, but because we will never be making a POST request with our given API, we decided this was a non issue.
 
+
+####Migrating from Phase 2 to Phase 3
+Since phase 2 we had all of the database information on the production droplet. However, this makes things very difficult for the front end developers on our team since we are not able to see if the database data is displaying correctly. In addition we had an issue with the Flask routes. Once we were able to fix the spaghetti tangle of a mess the import statements within Flask were, we were able to make use of the `create_db.py` and `populate_db.py`. However, `docker commit` on postgres does not save the database information within postgres. In the mean time, we have to always run these scripts whenever we create the docker containers from scratch.
 
 ## Back-end
 

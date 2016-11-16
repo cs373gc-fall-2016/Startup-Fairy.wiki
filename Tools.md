@@ -22,9 +22,11 @@ React is actually an open source library by Facebook. We decided to use React be
 #####Pip
 We used pip in order to install flask. In the future we would like to take advantage of `pip install -r requirements.txt` in order to avoid having to paste a long command from the README.
 
+#####Markdown2
+We were originally going to use a package called toMarkdown in order to convert the Markdown format of our data into HTML, but this library turned out be incompatible with our tech stack. Instead, we `pip install`ed markdown2 and ran `markdown2` whenever an entity had a summary. We told Jijna templating that this was safe HTML to inject into our code, therefore displaying any related links. However, since we scraped the data from Crunchbase, this means the links are relevant to Crunchbases database. In order to fix this, we will have to massage the data that we have. We may choose not to massage the data either in favor of displaying content more quickly. The downside of not massaging our data will be a decreased user experience. The site will seem "broken" if the user is not aware of how our site is set up.
+
 #####Griddle
 Griddle provides sortable tables, pagination, and is built using the React library. Much of the requirements for this assignment are satisfiable using Griddle. We did not want to hardcode a table in this phase since we would have to switch to a dynamic table in Phase 2 anyways.
-
 
 ####Migrating from Phase 1 to Phase 2
 In Phase 1 we merely used .json files that were grabbed from the file structure. The filenames contained no space in the names, and . In order to grab the file names, we removed all the spaces. For example, `ElonMusk.json` could be found at `startupfairy.com/people/ElonMusk`. This works for a static site, but not so well for a dynamic website. It is also not as user friendly to not be able to find Elon Musk's details at `startupfairy.com/people/elonmusk`. We want the url to not be case sensitive.
@@ -54,6 +56,8 @@ In order to make development simpler, we built the base container and hosted it 
 
 #### POSTGRES
 We used the official POSTGRES docker image to set up our database with. Then we connect to our POSTGRES database using SQLAlchemy. PostGres being an open-source database allows for tremendous growth and will allow for better tools and features to be provided over the course of the years. With over fifteen years of open-source contributions provided to the postgres community, this database appears to be a good fit with a site that's meant to display a vast amount of information on startups.
+
+A problem that arised from our stack was the entity made references to IDs and that do not exist in our database. This is because we only scraped a portion of the crunch base database. We may be working on massaging the data we send into the database so that we reduce the amount of work the front end has to do to make sure the website does not seem broke to the user.
 
 ## Embedded Media Services
 For this phase we only used Twitter for our details page. Twitter provides an easy to use embedded timeline feed when we provide it the twitter username. If we have on hand the entities' twitter handle, then we are able to use that to display their Twitter feed.

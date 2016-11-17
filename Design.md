@@ -132,5 +132,13 @@ Once these were done, our routes were ready to go and our data was ready to be s
 
 ## Search Capability (back-end)
 
-In order to integrate search capability into the website, we first needed to figure out what our inputs and outputs for the search functionality would be. As expected, our inputs can be considered queries which contain 1 or more tokens. For example, take the following query: `Elon Musk space`. Our input tokens consist of `Elon`, `Musk` and `space`. Our job is to return the results which have all three tokens, and the results that have _at least one_ token.
+In order to integrate search capability into the website, we first needed to figure out what our inputs and outputs for the search functionality would be. As expected, our inputs can be considered queries which contain 1 or more tokens. 
+
+For example, take the following query: `Elon Musk space`. Our input tokens consist of `Elon`, `Musk` and `space`. Our job is to return the results which have all three tokens, and the results that have _at least one_ token.
+
+What does it mean for a result to contain a token? Well, it means that at least _one_ of the fields (i.e. a word in a string variable) must contain the token. 
+
+A naive implementation would be to search through all entries in the database, check for each token and if there's a match, grab the ID of that database entry; however, the runtime complexity of this is `O(n^2)` which becomes really slow as the number of entries in the database increases - something that we should expect when implementing a website similar to IMDB.
+
+Instead of doing all of our processing during the time of the query, we chose to adopt the **inverted index** model and do some pre-processing. An inverted index is simple: you simply map all tokens in the database to a list of document IDs which they appear in. In laymen's terms, we take every possible word that exists in our database and we map it to a list of database entry IDs (the ID of the model).
 

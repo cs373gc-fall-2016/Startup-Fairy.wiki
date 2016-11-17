@@ -1,5 +1,7 @@
 # Search Implementation
 
+The search bar was implemented to allow users to search every attribute of every model. The results displayed show the 'and' results followed by the 'or' results of the user's search request.
+
 ## Route
 1. User types in the search bar form (located in base.html)
 2. Form's action sends the data to /search/ (views.py) as a GET request.

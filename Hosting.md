@@ -1,5 +1,5 @@
 How do you set up the Digital Ocean or AWS server?
-For this project, we chose to go with Digital Ocean because of its simplicity and power. Digital Ocean is deemed to be a robust computing platform for the cloud, which is used by many popular tech giants and if we wanted to get used to industry-wide standards, then one of the best ways to learn is to use the technologies that they use themselves. To set up the server, we followed these steps:
+For this project, we chose to go with Digital Ocean because of its simplicity and power. Digital Ocean is deemed to be a robust computing platform for the cloud, which is used by many popular tech giants and if we wanted to get used to industry-wide standards, then one of the best ways to learn is to use the technologies that they use themselves. Digital Ocean provides high performance virtual machines while retaining a simplistic set up as well as excellent customer support. To set up the server, we followed these steps:
 
 ## Account Creation
 1. Navigate to digitalocean.com
@@ -38,7 +38,7 @@ For this project, we chose to go with Digital Ocean because of its simplicity an
 1. To make it easy to develop on the Droplet, we used the command `python3 run.py &` to run the website as a background process.
 2. When we want to kill the process, we use the command `fuser -k 80/tcp`, which kills any processes currently using port `80`.
 
-This was it! Digital Ocean is pretty simple and we'd recommend it to anyone!
+This was it! Digital Ocean is pretty simple and we'd recommend it to anyone! Digital Ocean proves to be a much easier cloud computing platform versus Amazon Web Services and is great for developers who need to deploy quickly and still have the ability to scale their application.
 
 
 

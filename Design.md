@@ -129,3 +129,8 @@ To do this, we used the following functions respectively:
 
 Once these were done, our routes were ready to go and our data was ready to be served.
 
+
+## Search Capability (back-end)
+
+In order to integrate search capability into the website, we first needed to figure out what our inputs and outputs for the search functionality would be. As expected, our inputs can be considered queries which contain 1 or more tokens. For example, take the following query: `Elon Musk space`. Our input tokens consist of `Elon`, `Musk` and `space`. Our job is to return the results which have all three tokens, and the results that have _at least one_ token.
+

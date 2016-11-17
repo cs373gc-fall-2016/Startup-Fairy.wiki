@@ -1,3 +1,5 @@
+### Search Implementation
+
 ## Route
 1. User types in the search bar form (located in base.html)
 2. Form's action sends the data to /search/ (views.py) as a GET request.

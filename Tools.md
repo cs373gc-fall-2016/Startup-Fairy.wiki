@@ -54,6 +54,8 @@ In order to avoid having to install Postgres on our personal machines, we instal
 
 In order to make development simpler, we built the base container and hosted it on Docker hub so that every person could easily set up their environment.
 
+We ran our TravisCI tests inside docker containers also. When running tests, having our site up was a concern. Using a container strictly for about tests and a container strictly for our main database allows us to have a more robust site.
+
 #### POSTGRES
 We used the official POSTGRES docker image to set up our database with. Then we connect to our POSTGRES database using SQLAlchemy. PostGres being an open-source database allows for tremendous growth and will allow for better tools and features to be provided over the course of the years. With over fifteen years of open-source contributions provided to the postgres community, this database appears to be a good fit with a site that's meant to display a vast amount of information on startups.
 
@@ -65,3 +67,5 @@ For this phase we only used Twitter for our details page. Twitter provides an ea
 Other useful embedded media services we may be able to embed in the future may be a stock ticker for companies or any other metric to evaluate companies with. Also, the use of other media services such as Facebook and startup pages that are on other mediums of social media may provide very useful information of that respective startup.
 
 Social media has been a great tool in getting data out and quickly as to what companies are up to and what social impact they are exhibiting. Instagram may also be of use as images may provide a plethora of information of what the company is trying to show the media.
+
+If we have time, we would like to use the Google Maps API in order to display the city or location that an entity is located at.

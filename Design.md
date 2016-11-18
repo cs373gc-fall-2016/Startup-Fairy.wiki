@@ -155,3 +155,18 @@ In order to go through with this pre-processing, we first needed to create a mod
 This script goes through every field in every model in our database. For each string field, we first strip the string of its punctuation and case sensitivity - this will help make the search functionality more fluid. Next, we go through each word in each field and treat them as our "tokens". We first check to see if this token is already mapped to the current model ID to avoid duplicate results. If not, we append the current model ID to this token's list of model IDs which it appears in.
 
 Once this is done, we then iterate through all of the tokens in our map and create a new `Index` object out of them. Then, we use `db.session.add(<Index object>)` to add each `Index` object and `db.session.commit()` to commit our changes to the database.
+
+### Using the index to fetch search results
+
+Now that we have built the index and initialized everything in the database, how will we get the results? First we created a route in [views.py](../blob/dev/startupfairy/views.py) called `/search/<query_string>`, where `<query_string>` is the string in which the user entered to get search results. Each query string is formatted such that the spaces are translated to `+`s. For example, `Elon Musk` translates to `Elon+Musk`. 
+
+Once the route is hit, we take the query string and do some formatting in order to break the tokens up. This formatting includes:
+* Removing punctuation
+* Removing case-sensitivity
+* Replacing `+`s with spaces
+
+After formatting, we use `query_string.split()` to split the string up into its respective tokens. Next, for each word/token, we query the database using the command `db.session.query(Index).filter_by(token=word).one()` to fetch the `Index` object which maps to that token. 
+
+After this, we do some processing on the results in order to format it into a map that maps the model ID to a list of tokens and a model type. The reason we map the model ID to the list of tokens, and not the other way around, is to make it easier on the front-end logic to display results, considering we have to highlight keywords in the model that were found. We also map to a model type so that it is also easier on the front-end logic to fetch the appropriate route for the given model, instead of a bunch of conditionals to check what type of ID it is.
+
+Once this is done, we combine the results into a list of two dictionaries. The first dictionary contains the `AND` results, results in which EVERY token appears in. The second dictionary contains the `OR` results, results in which at least ONE of the tokens appears in. After combining the results, we return the JSON representation for the user of the route.

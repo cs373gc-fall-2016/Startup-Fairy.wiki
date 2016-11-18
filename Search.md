@@ -5,9 +5,9 @@ The search bar was implemented to allow users to search every attribute of every
 ## Route
 1. User types in the search bar form (located in base.html)
 2. Form's action sends the data to /search/ (views.py) as a GET request.
-	a. /search/ checks to see if query is found in db
-	b. if it's not found in db, it returns noresults.html
-	b. if it's found, it passes the query to results.html
+	*  /search/ checks to see if query is found in db
+	*  if it's not found in db, it returns noresults.html
+	*  if it's found, it passes the query to results.html
 3. results.html has an html header using the saved query, and the rest is rendered in react.
 
 

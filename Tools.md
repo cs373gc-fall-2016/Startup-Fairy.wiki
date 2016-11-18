@@ -72,4 +72,4 @@ If we have time, we would like to use the Google Maps API in order to display th
 
 ## Planning Poker
 
-Planning Poker was used to provide scrum tools for us to allow the use of determining where time had to be allocated and estimations of how long each activity would take. The estimations appeared to help severely cut down the actual time it took to implement a feature as it felt more surreal with a time sensitive domain. The time to implement each feature mentioned on the Planning Poker scrum board took roughly 3/4 the time of the estimate across the board.
+Planning Poker was used to provide scrum tools for us to allow the use of determining where time had to be allocated and estimations of how long each activity would take. The estimations appeared to help severely cut down the actual time it took to implement a feature as it felt more surreal with a time sensitive domain. The time to implement each feature mentioned on the Planning Poker scrum board took roughly 3/4 the time of the estimate across the board. Our board can be found [here](http://www.planitpoker.com/board/#/room/39d59f1eb5dc4d889b5d8c680ce14063).

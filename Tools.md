@@ -69,3 +69,7 @@ Other useful embedded media services we may be able to embed in the future may b
 Social media has been a great tool in getting data out and quickly as to what companies are up to and what social impact they are exhibiting. Instagram may also be of use as images may provide a plethora of information of what the company is trying to show the media.
 
 If we have time, we would like to use the Google Maps API in order to display the city or location that an entity is located at.
+
+## Planning Poker
+
+Planning Poker was used to provide scrum tools for us to allow the use of determining where time had to be allocated and estimations of how long each activity would take. The estimations appeared to help severely cut down the actual time it took to implement a feature as it felt more surreal with a time sensitive domain. The time to implement each feature mentioned on the Planning Poker scrum board took roughly 3/4 the time of the estimate across the board.

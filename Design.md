@@ -132,6 +132,8 @@ Once these were done, our routes were ready to go and our data was ready to be s
 
 ## Search Capability (back-end)
 
+### Inverted Index Concept
+
 In order to integrate search capability into the website, we first needed to figure out what our inputs and outputs for the search functionality would be. As expected, our inputs can be considered queries which contain 1 or more tokens. 
 
 For example, take the following query: `Elon Musk space`. Our input tokens consist of `Elon`, `Musk` and `space`. Our job is to return the results which have all three tokens, and the results that have _at least one_ token.
@@ -146,7 +148,9 @@ Why do this? Well, if you think about it, the runtime to fetch each token in the
 
 ![Inverted Index](http://apple.co/2g1SFA1)
 
-In order to go through with this preprocessing, we first needed to create a model in our database called `Index` - which stored both a token and a list of model IDs. This model would be represented as an entirely separate table in our database. Next, we wrote a script located [here](../blob/dev/startupfairy/populate_index.py). 
+### Building the index
+
+In order to go through with this pre-processing, we first needed to create a model in our database called `Index` - which stored both a token and a list of model IDs. This model would be represented as an entirely separate table in our database. Next, we wrote a script located [here](../blob/dev/startupfairy/populate_index.py). 
 
 This script goes through every field in every model in our database. For each string field, we first strip the string of its punctuation and case sensitivity - this will help make the search functionality more fluid. Next, we go through each word in each field and treat them as our "tokens". We first check to see if this token is already mapped to the current model ID to avoid duplicate results. If not, we append the current model ID to this token's list of model IDs which it appears in.
 

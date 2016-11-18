@@ -143,3 +143,9 @@ A naive implementation would be to search through all entries in the database, c
 Instead of doing all of our processing during the time of the query, we chose to adopt the **inverted index** model and do some pre-processing. An inverted index is simple: you simply map all tokens in the database to a list of document IDs which they appear in. In laymen's terms, we take every possible word that exists in our database and we map it to a list of database entry IDs (the ID of the model).
 
 Why do this? Well, if you think about it, the runtime to fetch each token in the database now becomes `O(n)` in total. Because we map each token to a list of model IDs, we don't have to do anything but retrieve those model IDs and return them in `O(1)` time.
+
+In order to go through with this preprocessing, we first needed to create a model in our database called `Index` - which stored both a token and a list of model IDs. This model would be represented as an entirely separate table in our database. Next, we wrote a script located [here](../blob/dev/startupfairy/populate_index.py). 
+
+This script goes through every field in every model in our database. For each string field, we first strip the string of its punctuation and case sensitivity - this will help make the search functionality more fluid. Next, we go through each word in each field and treat them as our "tokens". We first check to see if this token is already mapped to the current model ID to avoid duplicate results. If not, we append the current model ID to this token's list of model IDs which it appears in.
+
+Once this is done, we then iterate through all of the tokens in our map and create a new `Index` object out of them. Then, we use `db.session.add(<Index object>)` to add each `Index` object and `db.session.commit()` to commit our changes to the database.
